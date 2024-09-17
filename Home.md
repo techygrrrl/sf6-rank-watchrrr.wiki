@@ -1,5 +1,7 @@
 **sf6-rank-watchrrr** is a set of tools to provide Street Fighter 6 streamers with an overlay to watch their rank.
 
+This setup is a bit convoluted and expects you to know what user scripts are. If you don't, see [this](https://en.wikipedia.org/wiki/Userscript) and [this](https://en.wikipedia.org/wiki/Userscript_manager). [ViolentMonkey](https://violentmonkey.github.io/) is the one I currently use.
+
 It has 2 or 3 codebases, depending on the option you choose:
 
 - a server (in `./server`)

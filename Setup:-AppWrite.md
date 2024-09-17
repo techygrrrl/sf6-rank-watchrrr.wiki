@@ -22,6 +22,8 @@ The overlay is available at https://sf6-rank-watchrrr.techygrrrl.stream
 
 The overlay uses the data provided in the URL as query params to connect to your AppWrite project. By default, you would see blank data until you configure the URL.
 
+Do not load it into OBS until everything is working.
+
 ![image](https://github.com/user-attachments/assets/6129271d-a4bc-4e61-8675-2e1d38cb3640)
 
 The URL requires the following query params:
@@ -103,4 +105,8 @@ The user script refreshes the page periodically so as not to abuse the servers. 
 If everything was done correctly, you should see your rank reflected in the overlay URL.
 
 ![image](https://github.com/user-attachments/assets/47f2d79b-e237-4fb8-b42d-6431103226b8)
+
+Now that you can see it working at the provided URL in your browser, it's now ready to be loaded into OBS. I use the dimensions 660x128.
+
+![image](https://github.com/user-attachments/assets/dba76e6f-f68c-48fa-862c-e58cf1bd018e)
 

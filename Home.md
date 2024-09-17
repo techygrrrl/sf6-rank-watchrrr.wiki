@@ -1,5 +1,3 @@
-# sf6-rank-watchrrr
-
 A set of tools to provide Street Fighter 6 streamers with an overlay to watch their rank.
 
 There are 2 setup options:

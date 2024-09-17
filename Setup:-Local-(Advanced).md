@@ -4,6 +4,7 @@
 - User script that needs to be installed with your favourite script runner. This sends fresh data to the running server periodically (every 2 minutes but this can be configured). You need to be on the required page for the user script to run and send data to the server.
 - Website/Overlay that is hosted, but you can also run this locally. This is the browser source that you load into OBS. It communicates with the server running on your computer.
 
+The following instructions are developer-related. For more comprehensive instructions, see the AppWrite option on the right. The user script and overlay behave similarly so you may find this useful.
 
 ## Usage
 
